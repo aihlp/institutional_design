@@ -1,0 +1,19 @@
+{
+  "id": "review",
+  "name": "Review of work",
+  "from": "A person's work is reviewed by other people",
+  "to": "An AI agent's work is reviewed only by other AI agents",
+  "signal": {
+    "what": "Copilot code review now generally available",
+    "date": "2025-04-04",
+    "source": "https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/"
+  },
+  "actors": "Authors and reviewers of public pull requests on GitHub",
+  "measure": "Reviewed pull requests with an agent author and only agent reviewers, divided by those plus pull requests with a human author and only human reviewers",
+  "limits": [
+    "Covers public software projects on GitHub, not the whole economy.",
+    "Agent work submitted under a person's account counts as human, so the agent share is a minimum.",
+    "Only listed AI agents are recognized. Other bots are left out and counted separately.",
+    "Shows how often the new behavior occurs, not whether it protects quality as well as human review."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "search": "is:pr is:public -review:none",
+  "first_month": "2025-01",
+  "samples_per_month": 100,
+  "seconds_per_sample": 10,
+  "follow_up_days": 14,
+  "seed": 20261223,
+  "agent_authors": [
+    "copilot-swe-agent",
+    "devin-ai-integration",
+    "google-labs-jules",
+    "cursor",
+    "claude",
+    "chatgpt-codex-connector"
+  ],
+  "agent_reviewers": [
+    "copilot-pull-request-reviewer",
+    "coderabbitai",
+    "cursor",
+    "claude",
+    "chatgpt-codex-connector",
+    "gemini-code-assist",
+    "greptile-apps",
+    "cubic-dev-ai",
+    "sourcery-ai",
+    "qodo-merge-pro",
+    "devin-ai-integration",
+    "graphite-app",
+    "ellipsis-dev",
+    "copilot-swe-agent",
+    "google-labs-jules"
+  ]
+}
