@@ -45,7 +45,8 @@ def self_test(sources, text_of, res):
              "early": [0.03] * 18, "reversed": [0.6] * 12 + [0.2] * 6}
     for want, shares in cases.items():
         assert stage(months(shares)) == want, f"{want} data was classified as {stage(months(shares))}"
-    print("Self-test passed: wrong quote and wrong stage rejected, all five stages recognized")
+    assert stage(months([0.0] * 15 + [0.005] + [0.0] * 7)) == "unproven", "a single case was given a stage"
+    print("Self-test passed: wrong quote, wrong stage and single-case evidence rejected, all five stages recognized")
 
 
 def main():

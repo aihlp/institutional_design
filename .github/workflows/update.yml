@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches-ignore: [main]
-    paths: ["evidence/*/query.json"]
+    paths: ["evidence/*/query.json", "lab/stage.py"]
 permissions:
   contents: write
 concurrency: update

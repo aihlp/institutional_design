@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RULES = [
-    ("unproven", "Fewer than 15 consecutive months, or fewer than 50 cases in a compared month"),
+    ("unproven", "Fewer than 15 consecutive months, fewer than 50 cases in a compared month, or the new behavior seen fewer than 10 times in total"),
     ("reversed", "Each of the last 6 months is at least one third below the peak"),
     ("normal", "At least 50% in each of the last 6 months"),
     ("growing", "At least 10%, each of the last 3 months above the same month a year earlier, difference beyond chance"),
@@ -40,7 +40,7 @@ def consecutive(months):
 def stage(data):
     months = list(data)
     rows = [data[m] for m in months]
-    if len(rows) < 15 or not consecutive(months):
+    if len(rows) < 15 or not consecutive(months) or sum(pair(c)[0] for c in rows) < 10:
         return "unproven"
     last, before = rows[-3:], rows[-15:-12]
     if min(sum(pair(c)) for c in rows[-6:] + before) < 50:

@@ -8,7 +8,7 @@
   {
     "arxiv": "2607.13196",
     "title": "From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality",
-    "supports": true,
+    "supports": false,
     "quote": "However, these efficiency gains do not translate into better review quality."
   },
   {
