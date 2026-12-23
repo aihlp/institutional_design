@@ -1,0 +1,169 @@
+{
+ "stage": "reversed",
+ "through": "2026-11",
+ "cases": 7952,
+ "share_now": 0.0,
+ "share_year_ago": 0.0,
+ "months": {
+  "2025-01": {
+   "share": 0.0,
+   "human_by_both": 3,
+   "human_by_human": 231
+  },
+  "2025-02": {
+   "share": 0.0,
+   "human_by_agent": 1,
+   "human_by_both": 4,
+   "human_by_human": 265
+  },
+  "2025-03": {
+   "share": 0.0,
+   "human_by_agent": 2,
+   "human_by_both": 9,
+   "human_by_human": 251
+  },
+  "2025-04": {
+   "share": 0.0,
+   "human_by_agent": 1,
+   "human_by_both": 8,
+   "human_by_human": 222
+  },
+  "2025-05": {
+   "share": 0.0,
+   "human_by_agent": 1,
+   "human_by_both": 18,
+   "human_by_human": 247
+  },
+  "2025-06": {
+   "share": 0.0,
+   "human_by_agent": 1,
+   "human_by_both": 15,
+   "human_by_human": 226
+  },
+  "2025-07": {
+   "share": 0.0,
+   "agent_by_human": 2,
+   "human_by_agent": 4,
+   "human_by_both": 12,
+   "human_by_human": 233
+  },
+  "2025-08": {
+   "share": 0.0,
+   "human_by_both": 27,
+   "human_by_human": 208
+  },
+  "2025-09": {
+   "share": 0.0,
+   "agent_by_human": 1,
+   "human_by_agent": 4,
+   "human_by_both": 27,
+   "human_by_human": 212
+  },
+  "2025-10": {
+   "share": 0.0,
+   "agent_by_human": 2,
+   "human_by_agent": 2,
+   "human_by_both": 34,
+   "human_by_human": 273
+  },
+  "2025-11": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 4,
+   "human_by_agent": 4,
+   "human_by_both": 33,
+   "human_by_human": 228
+  },
+  "2025-12": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 2,
+   "human_by_agent": 7,
+   "human_by_both": 33,
+   "human_by_human": 171
+  },
+  "2026-01": {
+   "share": 0.0,
+   "agent_by_human": 7,
+   "human_by_agent": 4,
+   "human_by_both": 34,
+   "human_by_human": 245
+  },
+  "2026-02": {
+   "share": 0.0,
+   "agent_by_both": 2,
+   "human_by_agent": 8,
+   "human_by_both": 46,
+   "human_by_human": 263
+  },
+  "2026-03": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 3,
+   "human_by_agent": 15,
+   "human_by_both": 53,
+   "human_by_human": 305
+  },
+  "2026-04": {
+   "share": 0.0035,
+   "agent_by_agent": 1,
+   "agent_by_human": 2,
+   "human_by_agent": 13,
+   "human_by_both": 54,
+   "human_by_human": 284
+  },
+  "2026-05": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 1,
+   "human_by_agent": 18,
+   "human_by_both": 56,
+   "human_by_human": 291
+  },
+  "2026-06": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 2,
+   "human_by_agent": 26,
+   "human_by_both": 82,
+   "human_by_human": 301
+  },
+  "2026-07": {
+   "share": 0.0,
+   "agent_by_human": 2,
+   "human_by_agent": 27,
+   "human_by_both": 73,
+   "human_by_human": 302
+  },
+  "2026-08": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 3,
+   "human_by_agent": 25,
+   "human_by_both": 60,
+   "human_by_human": 316
+  },
+  "2026-09": {
+   "share": 0.0,
+   "agent_by_human": 2,
+   "human_by_agent": 40,
+   "human_by_both": 64,
+   "human_by_human": 371
+  },
+  "2026-10": {
+   "share": 0.0,
+   "agent_by_both": 1,
+   "agent_by_human": 2,
+   "human_by_agent": 63,
+   "human_by_both": 103,
+   "human_by_human": 531
+  },
+  "2026-11": {
+   "share": 0.0,
+   "agent_by_human": 3,
+   "human_by_agent": 58,
+   "human_by_both": 114,
+   "human_by_human": 642
+  }
+ }
+}
