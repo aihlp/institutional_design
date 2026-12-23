@@ -4,13 +4,13 @@ How institutional behavior changes as the regular economy moves toward an agent-
 
 | Institution | From | To | A year ago | Now | Stage |
 |---|---|---|---|---|---|
-| [Review of work](#review-of-work) | A person's work is reviewed by other people | An AI agent's work is reviewed only by other AI agents | 0.0% | 0.0% | **reversed** |
+| [Review of work](#review-of-work) | A person's work is reviewed by other people | An AI agent's work is reviewed only by other AI agents | 0.0% | 0.0% | **unproven** |
 
 ## Review of work
 
 **From:** A person's work is reviewed by other people  
 **To:** An AI agent's work is reviewed only by other AI agents  
-**Stage:** reversed  
+**Stage:** unproven  
 **Signal:** [Copilot code review now generally available](https://github.blog/changelog/2025-04-04-copilot-code-review-now-generally-available/), 2025-04-04
 
 **Measure:** Reviewed pull requests with an agent author and only agent reviewers, divided by those plus pull requests with a human author and only human reviewers. "Now" is the three months to 2026-11.
@@ -37,7 +37,7 @@ xychart-beta
 **Publications**
 
 - Supports: "We find that most AI-generated PRs receive no review and, when reviewed, are largely dominated by AI agents rather than humans." [These Aren't the Reviews You're Looking For How Humans Review AI-Generated Pull Requests](https://arxiv.org/abs/2605.02273)
-- Supports: "However, these efficiency gains do not translate into better review quality." [From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality](https://arxiv.org/abs/2607.13196)
+- Caution: "However, these efficiency gains do not translate into better review quality." [From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality](https://arxiv.org/abs/2607.13196)
 - Caution: "the direction of these trends flips under different but equally defensible analysis choices" [3100 Opinions on Code Review in an AI World: Building Causal Theory from Practitioner Discourse](https://arxiv.org/abs/2607.07980)
 
 **Limits**
@@ -55,7 +55,7 @@ The first rule that matches decides.
 
 | Stage | Rule |
 |---|---|
-| unproven | Fewer than 15 consecutive months, or fewer than 50 cases in a compared month |
+| unproven | Fewer than 15 consecutive months, fewer than 50 cases in a compared month, or the new behavior seen fewer than 10 times in total |
 | reversed | Each of the last 6 months is at least one third below the peak |
 | normal | At least 50% in each of the last 6 months |
 | growing | At least 10%, each of the last 3 months above the same month a year earlier, difference beyond chance |
