@@ -1,0 +1,57 @@
+{
+  "start": "2025-01",
+  "agents": {
+    "GitHub Copilot": "copilot-swe-agent",
+    "Devin": "devin-ai-integration",
+    "Google Jules": "google-labs-jules",
+    "Cursor": "cursor",
+    "Claude": "claude",
+    "OpenAI Codex": "chatgpt-codex-connector"
+  },
+  "agent_topics": [
+    "mcp-server",
+    "a2a",
+    "x402"
+  ],
+  "regular_topics": [
+    "openapi",
+    "graphql"
+  ],
+  "standards": {
+    "A2A": "a2aproject/A2A",
+    "MCP": "modelcontextprotocol/modelcontextprotocol",
+    "x402": "x402-foundation/x402"
+  },
+  "companies": {
+    "Google": [
+      "google"
+    ],
+    "Anthropic": [
+      "anthropic"
+    ],
+    "Microsoft / GitHub": [
+      "microsoft",
+      "github"
+    ],
+    "Coinbase": [
+      "coinbase"
+    ],
+    "Amazon": [
+      "amazon",
+      "aws"
+    ],
+    "OpenAI": [
+      "openai"
+    ],
+    "Cloudflare": [
+      "cloudflare"
+    ]
+  },
+  "research_phrases": [
+    "AI agents",
+    "agent-to-agent",
+    "agentic"
+  ],
+  "job_pattern": "\\bAI agents?\\b|\\bagentic\\b|\\bMCP\\b|agent-to-agent|\\bLLM agents?\\b",
+  "change_ratio": 1.25
+}
