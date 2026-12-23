@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Source",
+  "type": "object",
+  "required": ["id", "title", "status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^src_[a-z0-9]{8}$"},
+    "title": {"type": "string", "minLength": 1},
+    "url": {"type": ["string", "null"]},
+    "doi": {"type": ["string", "null"]},
+    "license": {"type": ["string", "null"]},
+    "status": {"enum": ["candidate", "extracted", "rejected"]},
+    "fetched_at": {"type": ["string", "null"], "format": "date-time"}
+  },
+  "additionalProperties": false
+}

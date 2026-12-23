@@ -1,0 +1,106 @@
+{
+  "def_a44a857c": {
+    "file": "definitions.jsonl",
+    "status": "draft"
+  },
+  "def_b6edb61a": {
+    "file": "definitions.jsonl",
+    "status": "draft"
+  },
+  "def_c48cc57c": {
+    "file": "definitions.jsonl",
+    "status": "draft"
+  },
+  "def_fe95c5cb": {
+    "file": "definitions.jsonl",
+    "status": "draft"
+  },
+  "ent_06340896": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_1262c0f9": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_3a0b97f0": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_4506d7a7": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_458f5294": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_4f749de7": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_5f6c8e8e": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_60eb4e2a": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_61a98439": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_7232d57b": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_a0fae083": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_aa6af4ed": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_b07916f8": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_bdfc634e": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_ce770667": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_dcde3b1d": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_e38e34f6": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_e657db41": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_f44ceb06": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "ent_fff992bb": {
+    "file": "entities.jsonl",
+    "status": null
+  },
+  "hyp_b294a37b": {
+    "file": "hypotheses.jsonl",
+    "status": "not_operationalizable"
+  },
+  "src_c28e7512": {
+    "file": "sources.jsonl",
+    "status": "extracted"
+  }
+}

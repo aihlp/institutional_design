@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Definition",
+  "type": "object",
+  "required": ["id", "term", "text", "source_id", "status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^def_[a-z0-9]{8}$"},
+    "term": {"type": "string", "minLength": 1},
+    "text": {"type": "string", "minLength": 1},
+    "source_id": {"type": "string", "pattern": "^src_[a-z0-9]{8}$"},
+    "status": {"enum": ["draft", "confirmed"]}
+  },
+  "additionalProperties": false
+}

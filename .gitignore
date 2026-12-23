@@ -1,60 +1,6 @@
-```
-# Dependencies
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.env
-.env.local
-.env.*
-pip-log.txt
-pipenv.lock
-poetry.lock
-.tox/
-.coverage
-.coverage.*
-.cache
-.mypy_cache/
 .pytest_cache/
-.hypothesis/
-
-# Build artifacts
+.venv/
+.env*
 build/
-dist/
-*.egg
-*.egg-info/
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-
-# Logs
-*.log
-logs/
-
-# Experimental outputs
-experiments/output/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-
-# Distribution / packaging
-*.tar.gz
-*.whl
-```

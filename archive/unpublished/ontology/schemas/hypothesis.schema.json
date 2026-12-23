@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Hypothesis",
+  "type": "object",
+  "required": ["id", "claim", "source_id", "status", "operationalizable", "metric_ref"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^hyp_[a-z0-9]{8}$"},
+    "claim": {"type": "string", "minLength": 1},
+    "method": {"type": ["string", "null"]},
+    "source_id": {"type": "string", "pattern": "^src_[a-z0-9]{8}$"},
+    "operationalizable": {"type": "boolean"},
+    "metric_ref": {
+      "type": ["string", "null"],
+      "description": "Which core/metrics_engine.py or clustering_engine.py metric this claim maps to, if any. Null when operationalizable=false."
+    },
+    "status": {"enum": ["untested", "not_operationalizable", "supported", "refuted", "inconclusive"]},
+    "test_id": {"type": ["string", "null"], "pattern": "^test_[a-z0-9]{8}$"}
+  },
+  "additionalProperties": false
+}

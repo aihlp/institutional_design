@@ -1,0 +1,46 @@
+{
+  "id": "S001",
+  "title": "Do AI agents and humans face the same institution? Pull requests on GitHub, March to November 2026",
+  "question": "When AI agents join a community that already has rules, are their contributions handled the way human contributions are, and how does that change over time?",
+  "registered": "2026-12-23",
+  "registration_note": "Fixed and committed before the study data was collected. An availability check beforehand displayed 30 individual agent pull requests; no human comparison was made.",
+  "agents": ["copilot-swe-agent", "devin-ai-integration", "google-labs-jules"],
+  "ignored_reviewers": ["github-actions", "dependabot", "renovate", "codecov", "vercel"],
+  "windows": ["2026-03-02", "2026-05-04", "2026-07-06", "2026-09-07", "2026-11-02"],
+  "window_days": 7,
+  "follow_up_days": 14,
+  "hour_slots_per_agent": 8,
+  "prs_per_slot": 50,
+  "max_repos_per_window": 300,
+  "max_prs_per_group_per_repo": 5,
+  "seed": 20261223,
+  "resamples": 2000,
+  "alpha": 0.01,
+  "outcomes": {
+    "merged_fast": "merged within 1 day",
+    "merged_slow": "merged after 1 day and within 14 days",
+    "rejected": "closed without merging within 14 days",
+    "open": "still open after 14 days"
+  },
+  "hypotheses": [
+    {"id": "S001-H1", "claim": "In the same repository and week, pull requests by AI agents end differently from pull requests by humans.", "metric": "outcome_gap", "minimum_effect": 0.10},
+    {"id": "S001-H2", "claim": "The difference between agent and human outcomes became smaller between the first and the last window.", "metric": "gap_reduction", "minimum_effect": 0.05},
+    {"id": "S001-H3", "claim": "Agent pull requests became more likely to be reviewed by another AI agent or bot between the first and the last window.", "metric": "agent_review_growth", "minimum_effect": 0.05}
+  ],
+  "decision_rule": "Supported: the estimate reaches the minimum effect and is statistically distinguishable from zero (H1: permutation p < 0.01; H2 and H3: 95% interval above 0). Refuted: the whole 95% interval lies below the minimum effect. Otherwise: inconclusive. If a control fails, every result is invalid.",
+  "controls": {
+    "trials": 100,
+    "resamples": 200,
+    "false_positive_max": 0.05,
+    "planted_shift": 0.25,
+    "detection_min": 0.95
+  },
+  "limitations": [
+    "This covers software work on public GitHub repositories. It does not represent the whole economy.",
+    "Humans may use AI tools without disclosure, which would make the measured difference smaller.",
+    "Agents may be given different kinds of tasks from humans. The study measures a difference, not its cause.",
+    "Only three agents are covered, and only repositories where agents and humans were both active in the same week.",
+    "Deleted or private repositories are missing.",
+    "Some reviewing bots follow fixed rules and are not AI agents."
+  ]
+}
